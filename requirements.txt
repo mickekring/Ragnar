@@ -1,6 +1,6 @@
 datasets==4.1.1
 ffmpeg-python==0.2.0
-nltk==3.9.1
+nltk==3.9.3
 openai-whisper==20250625
 pydub==0.25.1
 python-docx==1.2.0
